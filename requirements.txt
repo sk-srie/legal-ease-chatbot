@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+pinecone-client
+pypdf
+langchain
+langchain-core
+langchain-community
+langchain-pinecone
+langchain-groq
+sentence-transformers
+SpeechRecognition
+pandas
+tqdm
+PyAudio
